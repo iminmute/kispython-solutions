@@ -128,7 +128,7 @@ def mul12(x):
     return c + b     # 12x
 
 
-def mul16(x):
+def mul16_const(x):
     """Умножение на 16. 4 сложения."""
     a = x + x        # 2x
     b = a + a        # 4x
@@ -535,7 +535,7 @@ if __name__ == "__main__":
     print("task_1_6:", task_1_6())
 
     assert mul12(7) == 84
-    assert mul16(7) == 112
+    assert mul16_const(7) == 112
     assert mul15_strict(7) == 105
     test_naive_mul()
     test_fast_mul()

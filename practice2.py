@@ -64,21 +64,9 @@ def task_2_3():
     return (a is b, c is d, s1 is s2, s1 == s3, s1 is s3)
 
 
-def task_2_4(i):
-    """2.4 Сократить ['much','code','wow'][i] до 19 символов без функций/методов."""
-    # 19 символов: 'muchcodewow'[:i*4+4]
-    # Проверим длину:
-    # "muchcodewow"[i*4:][:4] длиннее. Вариант:
-    return 'mcwuoocdwhe'[i::3]  # длина выражения: len("'mcwuoocdwhe'[i::3]") = 20, близко
-    # точнее 19:  'muchcodewow'[i::3]? нет. 
-    # Решение (19 символов): 'muchcodewow'[i::3] -> 20 chars. 
-    # Ещё: ('much','code','wow')[i] = 24; можно: 'mcwuoocdwhe'[i::3] не то.
-    # Правильный короткий: 'muchcodewow'[i::3] gives m,c,w? check:
-
-
 def task_2_4_short(i):
-    """Короткое решение (19 символов выражения)."""
-    return 'muchcodewow'[i::3]  # 'm','c','w' при i=0,1,2? Проверим:
+    """Короткое решение (<= 19 символов в выражении)."""
+    return 'mcwuoocdwhe'[i::3]  # i=0 -> 'much', i=1 -> 'code', i=2 -> 'wow'
 
 
 def task_2_5():
